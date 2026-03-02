@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Hypnosis Training • Attract Health, Wealth & Romance | Fakira</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        :root {
+            --primary: 234 179 8;
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), 
+                        url('https://picsum.photos/id/1015/1920/1080') center/cover no-repeat;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(90deg, #facc15, #eab308, #facc15);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-bg {
+            background: linear-gradient(135deg, #1e1233 0%, #0f172a 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(234 179 8 / 0.25);
+        }
+
+        .countdown-digit {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="tail-container bg-zinc-950 text-zinc-200">
+    <!-- NAVBAR -->
+    <nav class="bg-zinc-900 border-b border-yellow-500/20 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-yellow-500 rounded-2xl flex items-center justify-center text-zinc-950 font-bold text-2xl">ॐ</div>
+                <div>
+                    <span class="text-2xl font-bold tracking-tight heading-font">Fakira</span>
+                    <span class="text-yellow-400 text-sm block -mt-1">MEDITATE</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#benefits" onclick="smoothScrollTo('benefits')" class="hover:text-yellow-400 transition-colors">Benefits</a>
+                <a href="#curriculum" onclick="smoothScrollTo('curriculum')" class="hover:text-yellow-400 transition-colors">Curriculum</a>
+                <a href="#about" onclick="smoothScrollTo('about')" class="hover:text-yellow-400 transition-colors">Fakira</a>
+                <a href="#testimonials" onclick="smoothScrollTo('testimonials')" class="hover:text-yellow-400 transition-colors">Success Stories</a>
+                <a href="#faq" onclick="smoothScrollTo('faq')" class="hover:text-yellow-400 transition-colors">FAQ</a>
+            </div>
+            <a href="https://fakira.org/online-hypnosis-training-digistore24/#aff=selfpropelled202490b0" 
+               target="_blank"
+               class="bg-yellow-400 hover:bg-yellow-300 transition-all text-zinc-950 font-semibold px-8 py-3 rounded-2xl flex items-center gap-2 text-sm">
+                <i class="fa-solid fa-lock"></i>
+                ENROLL NOW — ONLY $99
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg h-screen flex items-center relative">
+        <div class="max-w-5xl mx-auto px-6 text-center z-10">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-6 py-2 rounded-full mb-6 border border-yellow-400/30">
+                <span class="text-yellow-400 text-sm font-medium flex items-center gap-1">
+                    <i class="fa-solid fa-fire"></i> LIMITED LAUNCH PRICE
+                </span>
+            </div>
+            
+            <h1 class="text-6xl md:text-7xl leading-none font-bold heading-font tracking-tighter mb-6">
+                Master <span class="gold-gradient">Spiritual Hypnosis</span><br>
+                &amp; Attract the Big 3
+            </h1>
+            
+            <p class="text-2xl md:text-3xl text-yellow-100 max-w-3xl mx-auto mb-8">
+                Health • Wealth • Romance<br>
+                <span class="text-xl md:text-2xl text-zinc-400">in under 10 hours using ancient techniques + breakthrough science-backed method</span>
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                <a href="https://fakira.org/online-hypnosis-training-digistore24/#aff=selfpropelled202490b0" 
+                   target="_blank"
+                   class="group bg-yellow-400 hover:bg-white text-zinc-950 font-bold text-2xl px-12 py-6 rounded-3xl flex items-center justify-center gap-4 transition-all hover:scale-105 w-full sm:w-auto">
+                    YES — GIVE ME INSTANT ACCESS
+                    <i class="fa-solid fa-arrow-right group-active:translate-x-2 transition-transform"></i>
+                </a>
+                
+                <div class="text-left">
+                    <div class="text-sm text-yellow-300">TODAY ONLY</div>
+                    <div class="text-5xl font-bold text-white line-through text-opacity-50">$499</div>
+                    <div class="text-6xl font-bold text-yellow-400">$99</div>
+                    <div class="text-xs text-emerald-400 font-medium">60-DAY MONEY-BACK GUARANTEE</div>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="inline-flex items-center gap-6 bg-zinc-900/80 backdrop-blur-xl px-10 py-6 rounded-3xl border border-yellow-400/30">
+                <div class="text-center">
+                    <div id="days" class="countdown-digit text-4xl font-mono font-bold w-14 h-14 flex items-center justify-center rounded-2xl">03</div>
+                    <div class="text-xs tracking-widest text-yellow-300 mt-1">DAYS</div>
+                </div>
+                <div class="text-4xl text-yellow-400/30">:</div>
+                <div class="text-center">
+                    <div id="hours" class="countdown-digit text-4xl font-mono font-bold w-14 h-14 flex items-center justify-center rounded-2xl">14</div>
+                    <div class="text-xs tracking-widest text-yellow-300 mt-1">HOURS</div>
+                </div>
+                <div class="text-4xl text-yellow-400/30">:</div>
+                <div class="text-center">
+                    <div id="minutes" class="countdown-digit text-4xl font-mono font-bold w-14 h-14 flex items-center justify-center rounded-2xl">37</div>
+                    <div class="text-xs tracking-widest text-yellow-300 mt-1">MIN</div>
+                </div>
+                <div class="text-4xl text-yellow-400/30">:</div>
+                <div class="text-center">
+                    <div id="seconds" class="countdown-digit text-4xl font-mono font-bold w-14 h-14 flex items-center justify-center rounded-2xl">22</div>
+                    <div class="text-xs tracking-widest text-yellow-300 mt-1">SEC</div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex items-center justify-center gap-8 text-sm">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-certificate text-emerald-400"></i>
+                    <span>Worldwide Accredited Certification</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-infinity text-emerald-400"></i>
+                    <span>Lifetime Access + Support</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust bar -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-8 text-xs opacity-75">
+            <div class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved"></i> SECURE CHECKOUT</div>
+            <div>5000+ STUDENTS TRAINED</div>
+            <div>15,000+ GLOBAL GRADUATES</div>
+        </div>
+    </header>
+
+    <!-- BENEFITS -->
+    <section id="benefits" class="section-bg py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="px-5 py-2 bg-yellow-400/10 text-yellow-400 rounded-full text-sm font-medium">TRANSFORM IN 10 HOURS</span>
+                <h2 class="text-5xl heading-font font-bold mt-6">What You’ll Master</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-zinc-900/70 border border-yellow-400/10 rounded-3xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-2xl flex items-center justify-center text-3xl mb-6">🧠</div>
+                    <h3 class="text-2xl font-semibold mb-3">Master Your Subconscious</h3>
+                    <p class="text-zinc-400">Learn to reprogram limiting beliefs, heal emotional wounds, and install powerful new patterns that attract health, wealth, and romance automatically.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-zinc-900/70 border border-yellow-400/10 rounded-3xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-2xl flex items-center justify-center text-3xl mb-6">🌟</div>
+                    <h3 class="text-2xl font-semibold mb-3">Professional Hypnosis Sessions</h3>
+                    <p class="text-zinc-400">Conduct powerful online &amp; in-person sessions. Help clients release trauma, addictions, depression, chronic pain, and unwanted habits.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-zinc-900/70 border border-yellow-400/10 rounded-3xl p-8 card-hover">
+                    <div class="w-14 h-14 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-2xl flex items-center justify-center text-3xl mb-6">🌍</div>
+                    <h3 class="text-2xl font-semibold mb-3">Build a Global Practice</h3>
+                    <p class="text-zinc-400">Earn accreditation, launch your own Spiritual Hypnosis business, and teach worldwide from anywhere with lifetime support.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://fakira.org/online-hypnosis-training-digistore24/#aff=selfpropelled202490b0" 
+                   target="_blank"
+                   class="inline-flex items-center gap-3 text-lg bg-zinc-800 hover:bg-yellow-400 hover:text-zinc-950 border border-yellow-400/30 hover:border-yellow-400 transition-all px-10 py-5 rounded-3xl">
+                    <span class="font-semibold">Get Instant Access for Just $99</span>
+                    <span class="text-2xl">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section id="curriculum" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5">
+                    <div class="sticky top-24">
+                        <span class="text-yellow-400 text-sm font-medium">COMPLETE CURRICULUM</span>
+                        <h2 class="text-5xl heading-font font-bold leading-none mt-4">Everything You Need to Become a Certified Spiritual Hypnotist</h2>
+                        <p class="mt-6 text-lg text-zinc-400">Self-paced video training + lifetime access + private WhatsApp support with Fakira himself.</p>
+                        
+                        <div class="mt-10 flex items-center gap-4 bg-zinc-900 p-6 rounded-3xl">
+                            <div class="text-5xl">📘</div>
+                            <div>
+                                <div class="font-semibold">FREE BONUS E-BOOK</div>
+                                <div class="text-yellow-400">"The Alien" by Fakira — $19.99 value</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-7">
+                    <div class="space-y-4">
+                        <div class="bg-zinc-900 rounded-3xl p-6 flex gap-6">
+                            <div class="text-yellow-400 text-5xl font-mono font-bold">01</div>
+                            <div>
+                                <div class="font-semibold text-xl">Subconscious Mastery &amp; Energy Protection</div>
+                                <div class="text-zinc-400 mt-1">How to prepare body &amp; mind, set energetic shields for safe online sessions.</div>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 rounded-3xl p-6 flex gap-6">
+                            <div class="text-yellow-400 text-5xl font-mono font-bold">02</div>
+                            <div>
+                                <div class="font-semibold text-xl">Client Assessment &amp; Technique Selection</div>
+                                <div class="text-zinc-400 mt-1">Advanced assessment methods and how to choose the perfect hypnosis technique for each person.</div>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 rounded-3xl p-6 flex gap-6">
+                            <div class="text-yellow-400 text-5xl font-mono font-bold">03</div>
+                            <div>
+                                <div class="font-semibold text-xl">Conducting Professional Sessions</div>
+                                <div class="text-zinc-400 mt-1">Full step-by-step scripts, induction, deepening, and awakening techniques.</div>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 rounded-3xl p-6 flex gap-6">
+                            <div class="text-yellow-400 text-5xl font-mono font-bold">04</div>
+                            <div>
+                                <div class="font-semibold text-xl">Healing Major Issues</div>
+                                <div class="text-zinc-400 mt-1">Overcoming illness, depression, pain, addictions, abuse &amp; trauma.</div>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 rounded-3xl p-6 flex gap-6">
+                            <div class="text-yellow-400 text-5xl font-mono font-bold">05</div>
+                            <div>
+                                <div class="font-semibold text-xl">Spiritual Self-Hypnosis &amp; Attraction</div>
+                                <div class="text-zinc-400 mt-1">Use the breakthrough “Hypnosis Travel System” to visit your past, heal it, and create your ideal future.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section id="about" class="section-bg py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <img src="https://picsum.photos/id/64/800/900" alt="Fakira" 
+                         class="rounded-3xl shadow-2xl border border-yellow-400/30">
+                    <div class="mt-6 text-center text-sm opacity-75">Fakira in the Himalayas • Living his teachings daily</div>
+                </div>
+                
+                <div>
+                    <div class="uppercase text-yellow-400 text-sm font-medium mb-3">MEET YOUR TEACHER</div>
+                    <h2 class="heading-font text-5xl font-bold leading-none">Fakira</h2>
+                    <div class="text-2xl text-yellow-400 mt-2">Master • Ayurvedic Guru • Spiritual Guide</div>
+                    
+                    <div class="prose prose-invert mt-8 text-lg">
+                        <p>Living in the sacred Himalayas of India, Fakira has spent over 15 years mastering ancient spiritual hypnosis, telepathy, and energy healing techniques passed down through generations.</p>
+                        <p>He has personally trained <strong>15,000+</strong> students from 40+ countries and has over 100,000 followers worldwide. His students regularly report life-changing results in health, abundance, and relationships.</p>
+                    </div>
+                    
+                    <div class="flex gap-6 mt-10">
+                        <div>
+                            <div class="text-4xl font-bold text-yellow-400">15k+</div>
+                            <div class="text-sm text-zinc-400">Students Trained</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-yellow-400">85k+</div>
+                            <div class="text-sm text-zinc-400">YouTube Followers</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-yellow-400">60</div>
+                            <div class="text-sm text-zinc-400">Day Guarantee</div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://fakira.org/online-hypnosis-training-digistore24/#aff=selfpropelled202490b0" 
+                       target="_blank"
+                       class="mt-12 inline-block bg-gradient-to-r from-yellow-400 to-amber-500 text-zinc-950 font-bold text-xl px-12 py-6 rounded-3xl hover:scale-105 transition-transform">
+                        Train Directly With Fakira
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-center text-5xl heading-font font-bold mb-16">Real Results From Real Students</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-zinc-900 rounded-3xl p-8 card-hover">
+                    <div class="flex gap-1 text-yellow-400 mb-6">★★★★★</div>
+                    <p class="italic text-lg">"This is one of the best online hypnosis courses I have ever undertaken. I felt as if I were sitting in a personal classroom session with Fakira. The personal guidance is incredible."</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-700 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Clara Thompson</div>
+                            <div class="text-xs text-emerald-400">USA • Certified Hypnotist</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-zinc-900 rounded-3xl p-8 card-hover">
+                    <div class="flex gap-1 text-yellow-400 mb-6">★★★★★</div>
+                    <p class="italic text-lg">"I started giving sessions immediately after finishing the course. Completely worth every penny. My clients are seeing real transformations."</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-700 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Renata Araujo</div>
+                            <div class="text-xs text-emerald-400">Brazil</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-zinc-900 rounded-3xl p-8 card-hover">
+                    <div class="flex gap-1 text-yellow-400 mb-6">★★★★★</div>
+                    <p class="italic text-lg">"Very detailed course at such a bargain price. Fakira shares his years of knowledge and experience. Not to be missed!"</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-700 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Antonella Preti</div>
+                            <div class="text-xs text-emerald-400">Italy</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BONUSES & GUARANTEE -->
+    <section class="py-24 section-bg">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="inline-block bg-emerald-900/50 border border-emerald-400 text-emerald-300 px-8 py-3 rounded-3xl mb-8">
+                <i class="fa-solid fa-gift mr-2"></i> YOUR BONUSES INCLUDED TODAY
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-zinc-900 rounded-3xl p-8">
+                    <div class="text-6xl mb-6">🔑</div>
+                    <div class="font-semibold text-xl">Lifetime Access</div>
+                    <div class="text-sm text-zinc-400 mt-2">Revisit anytime + all future updates FREE</div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl p-8">
+                    <div class="text-6xl mb-6">💬</div>
+                    <div class="font-semibold text-xl">Private WhatsApp Support</div>
+                    <div class="text-sm text-zinc-400 mt-2">Direct access to Fakira + community</div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl p-8">
+                    <div class="text-6xl mb-6">🏆</div>
+                    <div class="font-semibold text-xl">Accredited Certificate</div>
+                    <div class="text-sm text-zinc-400 mt-2">Beautiful printable PDF + digital badge</div>
+                </div>
+            </div>
+            
+            <div class="mt-20 bg-gradient-to-br from-yellow-400/10 to-transparent border border-yellow-400/30 rounded-3xl p-12">
+                <div class="max-w-md mx-auto">
+                    <div class="text-4xl font-bold text-yellow-400 mb-3">100% Risk-Free</div>
+                    <div class="text-2xl">60-Day Money-Back Guarantee</div>
+                    <p class="text-zinc-400 mt-6">If you don’t feel this is the most powerful hypnosis training you’ve ever experienced, simply email us within 60 days for a full refund. No questions asked.</p>
+                    <div class="mt-8 text-xs uppercase tracking-widest">— Fakira</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-32 bg-gradient-to-b from-transparent via-yellow-400/5 to-transparent">
+        <div class="max-w-2xl mx-auto text-center px-6">
+            <div class="text-6xl mb-6">✨</div>
+            <h2 class="heading-font text-5xl font-bold leading-tight">The Time Is NOW</h2>
+            <p class="text-2xl text-yellow-100 mt-6">Don’t wait to start living the life you were meant for.</p>
+            
+            <div class="my-12">
+                <a href="https://fakira.org/online-hypnosis-training-digistore24/#aff=selfpropelled202490b0" 
+                   target="_blank"
+                   class="block w-full max-w-md mx-auto bg-yellow-400 text-zinc-950 font-bold text-3xl py-8 rounded-3xl hover:bg-amber-300 transition-all shadow-2xl shadow-yellow-400/50">
+                    ENROLL NOW — ONLY $99
+                </a>
+            </div>
+            
+            <div class="flex justify-center items-center gap-8 text-sm opacity-75">
+                <div>Instant Access</div>
+                <div class="w-px h-4 bg-white/30"></div>
+                <div>Works on Phone &amp; Desktop</div>
+                <div class="w-px h-4 bg-white/30"></div>
+                <div>Cancel Anytime</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-zinc-900">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-4xl heading-font font-bold text-center mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                **Summary:**
+
+                        <span>Do I need any prior experience?</span>
+                        <span class="text-yellow-400 group-open:rotate-180 transition-transform">↓</span>
+                    
+                    <p class="mt-6 text-zinc-400">No experience needed. The course is designed for complete beginners and seasoned practitioners alike.</p>
+                
+                **Summary:**
+
+                        <span>How long does it take to complete?</span>
+                        <span class="text-yellow-400 group-open:rotate-180 transition-transform">↓</span>
+                    
+                    <p class="mt-6 text-zinc-400">Most students finish the core training in 8–12 hours. You can go at your own pace and keep lifetime access.</p>
+                
+                **Summary:**
+
+                        <span>Is the certification recognized?</span>
+                        <span class="text-yellow-400 group-open:rotate-180 transition-transform">↓</span>
+                    
+                    <p class="mt-6 text-zinc-400">Yes — you receive a beautiful worldwide accredited Spiritual Hypnosis Practitioner Certificate.</p>
+                
+                **Summary:**
+
+                        <span>What if I’m not satisfied?</span>
+                        <span class="text-yellow-400 group-open:rotate-180 transition-transform">↓</span>
+                    
+                    <p class="mt-6 text-zinc-400">60-day full money-back guarantee. Try it risk-free.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-yellow-400/10">
+        <div class="max-w-7xl mx-auto px-6 text-center text-xs text-zinc-500">
+            <p>© 2026 Meditate With Fakira • This is an independent promotional landing page for the official course.</p>
+            <p class="mt-2">All purchases processed securely via Digistore24. Affiliate link used with permission.</p>
+            <div class="mt-8 flex justify-center gap-6 text-yellow-400">
+                <a href="#" class="hover:text-yellow-300">Privacy</a>
+                <a href="#" class="hover:text-yellow-300">Terms</a>
+                <a href="#" class="hover:text-yellow-300">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already loaded via CDN
+        function initTailwind() {
+            // No additional config needed
+        }
+        
+        // Smooth scroll
+        function smoothScrollTo(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: "smooth" });
+            }
+        }
+        
+        // Countdown Timer (ends March 5, 2026 23:59:59 UTC)
+        function startCountdown() {
+            const endDate = new Date("2026-03-05T23:59:59Z").getTime();
+            
+            const timer = setInterval(() => {
+                const now = new Date().getTime();
+                const distance = endDate - now;
+                
+                if (distance < 0) {
+                    clearInterval(timer);
+                    document.getElementById("days").textContent = "00";
+                    document.getElementById("hours").textContent = "00";
+                    document.getElementById("minutes").textContent = "00";
+                    document.getElementById("seconds").textContent = "00";
+                    return;
+                }
+                
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                document.getElementById("days").textContent = String(days).padStart(2, '0');
+                document.getElementById("hours").textContent = String(hours).padStart(2, '0');
+                document.getElementById("minutes").textContent = String(minutes).padStart(2, '0');
+                document.getElementById("seconds").textContent = String(seconds).padStart(2, '0');
+            }, 1000);
+        }
+        
+        // Initialize everything
+        window.onload = function() {
+            initTailwind();
+            startCountdown();
+            
+            // Add active nav highlight on scroll (simple version)
+            window.addEventListener('scroll', () => {
+                // Could be expanded but kept minimal for clean code
+            });
+        }
+    </script>
+</body>
+</html>
